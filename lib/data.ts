@@ -215,7 +215,7 @@ export const articles = [
     title: 'Veneer vs Laminate: Choosing the Right Finish for Your Interiors',
     category: 'Materials & Finishes',
     date: '2026-11-25',
-    image: '/images/articles/veneer-laminate.jpg',
+    image: '/images/articles/veneer-laminate.png',
     excerpt: 'Explore the differences between natural veneer and laminate, including their aesthetics, durability, maintenance, cost, and applications in modern interiors.'
   },
   {
@@ -223,7 +223,7 @@ export const articles = [
     title: 'Small Spaces, Big Possibilities: Designing Compact Homes',
     category: 'Space Planning',
     date: '2026-11-25',
-    image: '/images/articles/small-space.jpg',
+    image: '/images/articles/small-space-bg.png',
     excerpt: 'Discover how smart layouts, multifunctional furniture, lighting, and storage solutions can transform compact homes into spacious, comfortable, and stylish living environments.'
   },
   {
@@ -231,7 +231,7 @@ export const articles = [
     title: 'The Kitchen Work Triangle: Designing for Everyday Efficiency',
     category: 'Kitchen Design',
     date: '2026-11-25',
-    image: '/images/articles/kitchen-triangle.jpg',
+    image: '/images/articles/kitchen-triangle-bg.png',
     excerpt: 'Understand the relationship between the refrigerator, sink, and cooking zone, and how smart kitchen planning improves movement, functionality, and everyday workflow.'
   },
   {
@@ -239,7 +239,7 @@ export const articles = [
     title: 'The Art of Layered Lighting: Transforming Spaces Through Light',
     category: 'Lighting Design',
     date: '2026-11-25',
-    image: '/images/articles/layered-lighting.jpg',
+    image: '/images/articles/layered-lighting-bg.jpg',
     excerpt: 'Learn how ambient, task, and accent lighting work together to create depth, improve functionality, and transform the mood and atmosphere of your interiors.'
   },
   {
@@ -247,7 +247,7 @@ export const articles = [
     title: 'Plywood, MDF & HDHMR: Understanding Interior Furniture Boards',
     category: 'Material Knowledge',
     date: '2026-11-25',
-    image: '/images/articles/plywood-mdf.jpg',
+    image: '/images/articles/plywood-mdf.png',
     excerpt: 'Explore the differences between plywood, MDF, and HDHMR, including their properties, strength, moisture resistance, applications, and suitability for furniture.'
   },
   {
@@ -271,7 +271,7 @@ export const articles = [
     title: 'Biophilic Design: Bringing Nature Into Modern Interiors',
     category: 'Design Trends',
     date: '2026-11-25',
-    image: '/images/articles/biophilic-design.jpg',
+    image: '/images/articles/biophilic-design.png',
     excerpt: 'Explore how natural light, indoor plants, organic materials, textures, and nature-inspired elements create more connected, calming, and comfortable indoor environments.'
   },
   {
@@ -279,7 +279,7 @@ export const articles = [
     title: 'From Concept to Completion: The Journey of an Interior Project',
     category: 'Design & Execution',
     date: '2026-11-25',
-    image: '/images/articles/project-process.jpg',
+    image: '/images/articles/project-process.png',
     excerpt: 'Take a look at the interior design journey from initial consultation and space planning to visualisation, technical drawings, manufacturing, execution, and final handover.'
   },
   {
@@ -287,7 +287,7 @@ export const articles = [
     title: 'Factory-Made Furniture vs On-Site Carpentry: What Is the Difference?',
     category: 'Manufacturing',
     date: '2026-11-25',
-    image: '/images/articles/factory-vs-carpentry.jpg',
+    image: '/images/articles/factory-vs-carpentry.png',
     excerpt: 'Compare factory-manufactured furniture and on-site carpentry to understand differences in precision, quality control, flexibility, installation, and execution.'
   },
   {
@@ -295,7 +295,7 @@ export const articles = [
     title: 'Planning Your Interior Budget: Where to Invest and Where to Save',
     category: 'Budget & Planning',
     date: '2026-11-25',
-    image: '/images/articles/interior-budget.jpg',
+    image: '/images/articles/interior-budget.png',
     excerpt: 'Learn how to plan your interior budget, prioritise materials and furniture, balance quality with cost, and make smarter decisions for long-term value.'
   },
   {
@@ -303,7 +303,7 @@ export const articles = [
     title: 'The Hidden Details: Understanding Interior Furniture Hardware',
     category: 'Hardware & Detailing',
     date: '2026-11-25',
-    image: '/images/articles/furniture-hardware.jpg',
+    image: '/images/articles/furniture-hardware.png',
     excerpt: 'Discover how hinges, drawer runners, lift systems, pull-outs, and furniture accessories influence functionality, durability, convenience, and everyday comfort.'
   },
   {
@@ -311,7 +311,7 @@ export const articles = [
     title: 'Maintaining Your Interiors: A Guide to Materials and Finishes',
     category: 'Maintenance & Care',
     date: '2026-11-25',
-    image: '/images/articles/interior-maintenance.jpg',
+    image: '/images/articles/interior-maintenance.png',
     excerpt: 'Learn how to care for wood, veneer, laminate, stone, glass, metal, upholstery, and furniture surfaces to preserve their appearance and extend their lifespan.'
   },
   {
@@ -319,7 +319,7 @@ export const articles = [
     title: 'False Ceilings Explained: Design, Lighting and Functionality',
     category: 'Ceiling Design',
     date: '2026-11-25',
-    image: '/images/articles/false-ceiling.jpg',
+    image: '/images/articles/false-ceiling.png',
     excerpt: 'Explore false ceiling designs, materials, lighting integration, proportions, and practical planning considerations for functional and aesthetically balanced interiors.'
   }
 ];

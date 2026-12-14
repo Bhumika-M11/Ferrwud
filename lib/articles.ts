@@ -23,7 +23,7 @@ export const articles: Article[] = [
     category: "Materials & Finishes",
     date: "2026-11-25",
     backgroundImage: "/images/articles/veneer-laminate-bg.jpg",
-    image: "/images/articles/veneer-laminate.jpg",
+    image: "/images/articles/veneer-laminate.png",
     excerpt:
       "Explore the differences between natural veneer and laminate, their durability, aesthetics, maintenance, and where each material works best.",
     seoTitle: "Veneer vs Laminate | Interior Finishes Guide",
@@ -73,7 +73,7 @@ export const articles: Article[] = [
     title: "Small Spaces, Big Possibilities: Designing Compact Homes",
     category: "Space Planning",
     date: "2026-11-25",
-    backgroundImage: "/images/articles/small-space-bg.jpg",
+    backgroundImage: "/images/articles/small-space-bg.png",
     image: "/images/articles/small-space.jpg",
     excerpt:
       "Discover how thoughtful space planning, multifunctional furniture, lighting, and storage can make compact homes feel spacious and comfortable.",
@@ -125,7 +125,7 @@ export const articles: Article[] = [
     title: "The Kitchen Work Triangle: Designing for Everyday Efficiency",
     category: "Kitchen Design",
     date: "2026-11-25",
-    backgroundImage: "/images/articles/kitchen-triangle-bg.jpg",
+    backgroundImage: "/images/articles/kitchen-triangle-bg.png",
     image: "/images/articles/kitchen-triangle.jpg",
     excerpt:
       "Learn how the relationship between the refrigerator, sink, and cooking zone influences kitchen movement, functionality, and workflow.",
@@ -238,8 +238,8 @@ export const articles: Article[] = [
     title: "Plywood, MDF & HDHMR: Understanding Interior Furniture Boards",
     category: "Material Knowledge",
     date: "2026-11-25",
-    backgroundImage: "/images/articles/plywood-mdf-bg.jpg",
-    image: "/images/articles/plywood-mdf.jpg",
+    backgroundImage: "/images/articles/plywood-mdf-bg.png",
+    image: "/images/articles/plywood-mdf.png",
     excerpt:
       "A practical guide to engineered wood boards, their properties, applications, and considerations for furniture and interior cabinetry.",
     seoTitle: "Plywood vs MDF vs HDHMR | Furniture Board Guide",
@@ -298,7 +298,7 @@ export const articles: Article[] = [
     title: "Wardrobe Design: Planning Storage for the Way You Live",
     category: "Furniture Design",
     date: "2026-11-25",
-    backgroundImage: "/images/articles/wardrobe-design-bg.jpg",
+    backgroundImage: "/images/bedrooms/b6.png",
     image: "/images/articles/wardrobe-design.jpg",
     excerpt:
       "Explore wardrobe planning, internal organisation, hanging zones, drawers, accessories, and storage strategies that make everyday routines easier.",
@@ -351,7 +351,7 @@ export const articles: Article[] = [
     title: "Colour Psychology in Interiors: Creating the Right Mood",
     category: "Design Principles",
     date: "2026-11-25",
-    backgroundImage: "/images/articles/color-psychology-bg.jpg",
+    backgroundImage: "/images/articles/color-psychology-bg.png",
     image: "/images/articles/color-psychology.jpg",
     excerpt:
       "Discover how colour, undertones, contrast, and saturation influence the mood and perception of a space, and how to build a balanced colour palette.",
@@ -404,8 +404,8 @@ export const articles: Article[] = [
     title: "Biophilic Design: Bringing Nature Into Modern Interiors",
     category: "Design Trends",
     date: "2026-11-25",
-    backgroundImage: "/images/articles/biophilic-design-bg.jpg",
-    image: "/images/articles/biophilic-design.jpg",
+    backgroundImage: "/images/articles/biophilic-design-bg.png",
+    image: "/images/articles/biophilic-design.png",
     excerpt:
       "Learn how natural light, plants, organic materials, textures, and nature-inspired design can create more connected and comfortable indoor environments.",
     seoTitle: "Biophilic Interior Design | Nature Inspired Spaces",
@@ -457,8 +457,8 @@ export const articles: Article[] = [
     title: "From Concept to Completion: The Journey of an Interior Project",
     category: "Design & Execution",
     date: "2026-11-25",
-    backgroundImage: "/images/articles/project-process-bg.jpg",
-    image: "/images/articles/project-process.jpg",
+    backgroundImage: "/images/articles/project-process-bg.png",
+    image: "/images/articles/project-process.png",
     excerpt:
       "Explore the stages of an interior design project, from initial consultation and space planning to drawings, manufacturing, installation, and final handover.",
     seoTitle: "Interior Design Project Process | Concept to Execution",
@@ -517,8 +517,8 @@ export const articles: Article[] = [
     title: "Factory-Made Furniture vs On-Site Carpentry: What Is the Difference?",
     category: "Manufacturing",
     date: "2026-11-25",
-    backgroundImage: "/images/articles/factory-vs-carpentry-bg.jpg",
-    image: "/images/articles/factory-vs-carpentry.jpg",
+    backgroundImage: "/images/articles/factory-vs-carpentry-bg.png",
+    image: "/images/articles/factory-vs-carpentry.png",
     excerpt:
       "Understand the differences between factory manufacturing and on-site carpentry in terms of precision, workflow, quality control, installation, and design flexibility.",
     seoTitle: "Factory Furniture vs On-Site Carpentry | Interior Guide",
@@ -570,8 +570,8 @@ export const articles: Article[] = [
     title: "Planning Your Interior Budget: Where to Invest and Where to Save",
     category: "Budget & Planning",
     date: "2026-11-25",
-    backgroundImage: "/images/articles/interior-budget-bg.jpg",
-    image: "/images/articles/interior-budget.jpg",
+    backgroundImage: "/images/articles/interior-budget-bg.png",
+    image: "/images/articles/interior-budget.png",
     excerpt:
       "Learn how to allocate your interior budget across furniture, materials, lighting, hardware, finishes, and execution while prioritising long-term value.",
     seoTitle: "Interior Design Budget Guide | Planning Your Home Interiors",
@@ -623,8 +623,8 @@ export const articles: Article[] = [
     title: "The Hidden Details: Understanding Interior Furniture Hardware",
     category: "Hardware & Detailing",
     date: "2026-11-25",
-    backgroundImage: "/images/articles/furniture-hardware-bg.jpg",
-    image: "/images/articles/furniture-hardware.jpg",
+    backgroundImage: "/images/articles/furniture-hardware-bg.png",
+    image: "/images/articles/furniture-hardware.png",
     excerpt:
       "Discover how hinges, drawer runners, lift systems, handles, and specialised accessories influence furniture functionality, durability, and everyday comfort.",
     seoTitle: "Interior Furniture Hardware Guide | Hinges, Drawers & Accessories",
@@ -676,8 +676,8 @@ export const articles: Article[] = [
     title: "Maintaining Your Interiors: A Guide to Materials and Finishes",
     category: "Maintenance & Care",
     date: "2026-11-25",
-    backgroundImage: "/images/articles/interior-maintenance-bg.jpg",
-    image: "/images/articles/interior-maintenance.jpg",
+    backgroundImage: "/images/articles/interior-maintenance-bg.png",
+    image: "/images/articles/interior-maintenance.png",
     excerpt:
       "Learn how to maintain wood, laminate, stone, glass, metal, upholstery, and interior surfaces to preserve their appearance and extend their life.",
     seoTitle: "Interior Maintenance Guide | Wood, Laminate, Stone & Furniture",
@@ -736,8 +736,8 @@ export const articles: Article[] = [
     title: "False Ceilings Explained: Design, Lighting and Functionality",
     category: "Ceiling Design",
     date: "2026-11-25",
-    backgroundImage: "/images/articles/false-ceiling-bg.jpg",
-    image: "/images/articles/false-ceiling.jpg",
+    backgroundImage: "/images/articles/false-ceiling-bg.png",
+    image: "/images/articles/false-ceiling.png",
     excerpt:
       "Understand false ceiling types, lighting integration, proportions, material considerations, and how ceiling design influences the overall interior experience.",
     seoTitle: "False Ceiling Design Guide | Types, Lighting & Planning",

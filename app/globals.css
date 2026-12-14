@@ -151,6 +151,12 @@ img {
   object-fit: contain;
 }
 
+.logo-image {
+  width: 120px;
+  height: 110px;
+  object-fit: contain;
+}
+
 .desktop-nav {
     display: flex;
     align-items: center;
