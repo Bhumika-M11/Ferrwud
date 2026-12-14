@@ -92,11 +92,6 @@ export default function Ideas() {
           ))}
         </div>
 
-        {/* Disclaimer */}
-        <p className="demo-disclaimer">
-          These are draft articles and should be reviewed
-          and approved before launch.
-        </p>
       </section>
 
       {/* Call To Action */}

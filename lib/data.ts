@@ -39,7 +39,7 @@ export const projects: Project[] = [
     title: 'The Quiet Residence',
     category: 'Luxury Residences',
     type: 'Apartment',
-    location: 'Bengaluru · Demo project',
+    location: 'Bengaluru ',
     image: photos.project1,
     gallery: [
       '/images/project1/hall.png',
@@ -60,7 +60,7 @@ export const projects: Project[] = [
     title: 'Earth & Oak',
     category: 'Apartment',
     type: 'Apartment',
-    location: 'South India · Demo project',
+    location: 'South India',
     image: photos.villa,
     gallery: [
       '/images/project2/hall.jpg',
@@ -239,7 +239,7 @@ export const articles = [
     title: 'The Art of Layered Lighting: Transforming Spaces Through Light',
     category: 'Lighting Design',
     date: '2026-11-25',
-    image: '/images/articles/layered-lighting-bg.jpg',
+    image: '/images/articles/layered-lighting.png',
     excerpt: 'Learn how ambient, task, and accent lighting work together to create depth, improve functionality, and transform the mood and atmosphere of your interiors.'
   },
   {
@@ -255,7 +255,7 @@ export const articles = [
     title: 'Wardrobe Design: Planning Storage for the Way You Live',
     category: 'Furniture Design',
     date: '2026-11-25',
-    image: '/images/articles/wardrobe-design.jpg',
+    image: '/images/articles/wardrobe-design.png',
     excerpt: 'Explore smart wardrobe planning with hanging zones, drawers, accessories, shelves, and storage solutions designed around your lifestyle and everyday needs.'
   },
   {

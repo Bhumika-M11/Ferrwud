@@ -38,7 +38,7 @@ export default function Home() {
                 <SectionIntro eyebrow="A SELECTION OF CONCEPTS" title="Spaces we've shaped" description="Every space begins with an idea. Every detail brings it to life." />
                 <Link href="/projects" className="text-link heading-link">View all projects <ArrowUpRight size={16} /></Link></div>
             <div className="project-grid home-projects">{projects.slice(0, 4).map((p, i) => <ProjectCard key={p.slug} project={p} index={i} />)}</div>
-            <p className="demo-disclaimer">Portfolio imagery and project names shown here are illustrative demo concepts, not confirmed FERRWUD client projects.</p></section>
+            </section>
 
         <section className="manifesto">
             <div className="manifesto-image">
@@ -76,7 +76,6 @@ export default function Home() {
                     <p>{a.excerpt}</p>
                     <span className="text-link">Read the story 
                         <ArrowUpRight size={15} /></span></Link>)}</div>
-                        <p className="demo-disclaimer">Journal entries are original placeholder content for the starter site and should be reviewed before launch.</p>
                         </section>
         <CTA /></>
 }

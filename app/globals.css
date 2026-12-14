@@ -529,9 +529,13 @@ h2 em,
 }
 
 .project-image img,
-.service-photo img,
-.journal-card img {
+.service-photo img {
     transition: transform .7s cubic-bezier(.2, .65, .3, 1)
+}
+
+.journal-card img {
+    transition: transform .7s cubic-bezier(.2, .65, .3, 1);
+    object-fit: contain
 }
 
 .project-card:hover .project-image img,
@@ -1154,7 +1158,8 @@ h2 em,
 
 .article-card img {
     height: 245px;
-    margin-bottom: 16px
+    margin-bottom: 16px;
+    object-fit: contain;
 }
 
 .article-card h3 {

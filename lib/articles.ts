@@ -178,8 +178,8 @@ export const articles: Article[] = [
     title: "The Art of Layered Lighting: Transforming Spaces Through Light",
     category: "Lighting Design",
     date: "2026-11-25",
-    backgroundImage: "/images/articles/layered-lighting-bg.jpg",
-    image: "/images/articles/layered-lighting.jpg",
+    backgroundImage: "/images/articles/layered-lighting-bg.png",
+    image: "/images/articles/layered-lighting.png",
     excerpt:
       "Understand ambient, task, and accent lighting and learn how layering different lighting sources creates depth, comfort, and atmosphere.",
     seoTitle: "Layered Lighting in Interior Design | Complete Guide",
@@ -299,7 +299,7 @@ export const articles: Article[] = [
     category: "Furniture Design",
     date: "2026-11-25",
     backgroundImage: "/images/bedrooms/b6.png",
-    image: "/images/articles/wardrobe-design.jpg",
+    image: "/images/articles/wardrobe-design.png",
     excerpt:
       "Explore wardrobe planning, internal organisation, hanging zones, drawers, accessories, and storage strategies that make everyday routines easier.",
     seoTitle: "Wardrobe Interior Design & Storage Planning Guide",
