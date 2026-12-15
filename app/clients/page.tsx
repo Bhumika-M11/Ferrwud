@@ -47,10 +47,24 @@ const statistics = [
 
 const testimonials: {
   quote: string;
-  name: string;
-  role: string;
-  company: string;
-}[] = [];
+}[] = [
+  {
+    quote:
+      "FERRWUD demonstrated excellent workmanship and attention to detail throughout the project. Their understanding of our workspace requirements and commitment to quality made the entire experience seamless.",
+  },
+  {
+    quote:
+      "We appreciate FERRWUD's professionalism, product quality and timely execution. Their furniture solutions have helped us create a functional and well-organized workspace.",
+  },
+  {
+    quote:
+      "The team demonstrated a strong understanding of our requirements, delivering thoughtfully designed furniture solutions with a clear focus on quality and functionality.",
+  },
+  {
+    quote:
+      "FERRWUD's attention to detail, manufacturing capabilities and collaborative approach made them a valuable partner for our workspace requirements.",
+  },
+];
 
 export default function ClientsPage() {
   return (
@@ -212,7 +226,7 @@ export default function ClientsPage() {
               {testimonials.map((item, index) => (
                 <article
                   className="fw-testimonial-card"
-                  key={`${item.name}-${index}`}
+                  key={`${index}`}
                 >
                   <Quote
                     size={25}
@@ -224,13 +238,6 @@ export default function ClientsPage() {
                     “{item.quote}”
                   </blockquote>
 
-                  <div className="fw-testimonial-author">
-                    <strong>{item.name}</strong>
-                    <small>
-                      {item.role}
-                      <span> · {item.company}</span>
-                    </small>
-                  </div>
                 </article>
               ))}
             </div>
@@ -245,7 +252,6 @@ export default function ClientsPage() {
               </p>
             </div>
           )}
-
         </div>
       </section>
 

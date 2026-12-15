@@ -96,16 +96,30 @@ export default async function ProjectDetail({
         </div>
       </section>
 
-      <section className="detail-gallery">
-  {p.gallery.map((photo, index) => (
-    <div className="detail-gallery-item" key={index}>
-      <img
-        src={photo}
-        alt={`${p.title} gallery image ${index + 1}`}
+{p.video ? (
+  <section className="detail-video-layout">
+    <div className="detail-video-container">
+      <video
+        src={p.video}
+        poster={p.image}
+        controls
+        playsInline
+        preload="metadata"
       />
     </div>
-  ))}
-</section>
+  </section>
+) : (
+  <section className="detail-gallery">
+    {p.gallery.map((photo, index) => (
+      <div className="detail-gallery-item" key={index}>
+        <img
+          src={photo}
+          alt={`${p.title} gallery image ${index + 1}`}
+        />
+      </div>
+    ))}
+  </section>
+)}
 
       <section className="content-page">
         <div className="section-heading-row">

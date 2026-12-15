@@ -31,6 +31,7 @@ export type Project = {
   gallery: string[];
   intro: string;
   style: string;
+  video?: string;
 };
 
 export const projects: Project[] = [
@@ -118,6 +119,24 @@ export const projects: Project[] = [
     intro: 'An inviting contemporary home pairing earthy textures with clean architectural lines.',
     style: 'Contemporary natural',
   },
+
+    {
+  slug: 'new-interior-project',
+  title: 'Residence',
+  category: 'Villas',
+  type: 'Villa',
+  location: 'South India',
+
+  image: '/images/villa.png',
+
+  video: '/interior-project.mp4',
+
+  gallery: [],
+
+  intro: 'A thoughtfully designed residence showcasing contemporary interiors, materials and architectural details.',
+
+  style: 'Contemporary natural',
+},
 
   {
     slug: 'modular-kitchen-design',
